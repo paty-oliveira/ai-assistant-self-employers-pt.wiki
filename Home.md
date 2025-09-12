@@ -1,1 +1,11 @@
-Welcome to the ai-assistant-self-employers-pt wiki!
+## Description
+tbc
+
+
+## Problem
+tbc
+
+
+## Solution
+tbc
+### Architecture
