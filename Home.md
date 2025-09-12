@@ -11,7 +11,7 @@ The application is structured into three main components, working together to de
 
 ### PDF Documents Ingestion
 - **Official government PDFs** are uploaded and processed.
-- Content is extracted and indexed using `LlamaCloudIndex`, making it easy to retrieve accurate information.
+- Content is extracted and indexed using **Llama Index** through LlamaCloud, making it easy to retrieve accurate information.
 
 ### Backend (API Layer)
 - Built with **FastAPI**, the backend handles requests from the frontend.
