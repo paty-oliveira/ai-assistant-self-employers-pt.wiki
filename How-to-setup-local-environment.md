@@ -8,7 +8,7 @@ Before setting up your local environment, ensure you have:
 - [LLama Cloud API key](https://docs.cloud.llamaindex.ai/api_key)
 - [OpenAI API key](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)
 
-## How to setup the local environment
+## How to setup
 
 1. Add the LLama Cloud and OpenAI API keys in `.env` file.
 2. Initialize the app by running the following command in the root:
