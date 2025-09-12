@@ -17,7 +17,7 @@ Before setting up your local environment, ensure you have:
 docker compose up 
 ```
 
-You should be able to interact with the app after docker compose spin up. 
+You should be able to interact with the app after the docker compose spins up. 
 
 - **Backend/FastAPI** is running in the **port 8000**
 - **Frontend/Streamlit** is running in the **port 8501**
